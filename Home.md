@@ -1,1 +1,1 @@
-Welcome to the bookbinder wiki!
+[[Credentials for multiple git services|Credentials-for-multiple-git-services]]
