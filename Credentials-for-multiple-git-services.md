@@ -1,4 +1,4 @@
-You need git credentials to be able to aggregate your various documentation sources. For example, if you are using both GitHub and Bitbucket to store different documentation sections, you'd need to configure git credentials so that both services can be accessed.
+You need git credentials to be able to aggregate your various documentation sources. For example, if you are using both GitHub and Bitbucket to store different documentation sections, you need to configure git credentials so that both services can be accessed.
 
 ## SSH protocol
 
