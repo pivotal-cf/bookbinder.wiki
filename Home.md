@@ -1,1 +1,1 @@
-[[Credentials for multiple git services|Credentials-for-multiple-git-services]]
+You can find guides on esoteric topics here. See the pages list to navigate.
