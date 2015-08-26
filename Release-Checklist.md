@@ -1,4 +1,4 @@
-[ ] Accept all stories that are in the release
+[] Accept all stories that are in the release
 
 [ ] Run tests on master: `bundle exec rspec spec/`
 
