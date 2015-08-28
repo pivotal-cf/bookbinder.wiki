@@ -2,7 +2,9 @@
 
 [ ] Run tests on master: `bundle exec rspec spec/`
 
-[ ] Bump bookbinder.gemspec on local master 
+[ ] Bump bookbinder.gemspec on local master
+
+[ ] Update README with new version
 
 [ ] Push to master on Github
 
