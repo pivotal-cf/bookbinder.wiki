@@ -4,8 +4,6 @@
 
 [ ] Bump bookbinder.gemspec on local master
 
-[ ] Update README with new version
-
 [ ] Push to master on Github
 
 [ ] In GitHub, draft a new release:
