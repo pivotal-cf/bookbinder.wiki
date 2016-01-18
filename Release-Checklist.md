@@ -18,4 +18,4 @@
 
 [ ] Run `gem push bookbindery-X.Y.Z.gem` matches version
 
-[ ] Bump Gemfile in docs-book-cloudfoundry, docs-book-pivotalcf, docs-book-runpivotal
+After the Pub Tools team completes these steps, anyone who wants to use the new release should update the Gemfile in their book's repository. For example, the CF Docs team should bump their Gemfile and Gemfile.lock in  docs-book-cloudfoundry, docs-book-pivotalcf, and docs-book-runpivotal.
