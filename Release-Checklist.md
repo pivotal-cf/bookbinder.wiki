@@ -18,4 +18,4 @@
 
 [ ] Run `gem push bookbindery-X.Y.Z.gem` matches version
 
-<strong>Note</strong>: After the Pub Tools team completes these steps, anyone who wants to use the new release should update the Gemfile in their book's repository. For example, the CF Docs team should bump their Gemfile and Gemfile.lock in  docs-book-cloudfoundry, docs-book-pivotalcf, and docs-book-runpivotal.
+[ ] Send email to pub-tools@pivotal.io, cf-docs@pivotal.io, and data-docs@pivotal.io explaining what updates they need to make to accommodate any breaking changes, and reminding them to update the Gemfile and Gemfile.lock in each of their books' repositories by running `bundle update` and git pushing the new Gemfile and Gemfile/lock files.
