@@ -1,6 +1,6 @@
 [ ] Accept all stories that are in the release
 
-[ ] Run tests on master: `bundle exec rspec spec/`
+[ ] Run tests on master: `bundle exec rake`
 
 [ ] Bump bookbinder.gemspec on local master
 
